@@ -76,6 +76,9 @@
             "production": {
               "buildTarget": "Ecommerce-RouteAcademy-FinalProject:build:production"
             },
+            "alpha": {
+              "buildTarget": "Ecommerce-RouteAcademy-FinalProject:build:alpha"
+            },
             "development": {
               "buildTarget": "Ecommerce-RouteAcademy-FinalProject:build:development"
             }
