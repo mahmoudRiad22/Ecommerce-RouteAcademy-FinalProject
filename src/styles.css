@@ -1,2 +1,17 @@
-/* You can add global styles to this file, and also import other style files */
+/* *flowbite DEFAULT THEME */
+/* @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import 'flowbite/src/themes/default'; */
+
+/** flowbite PLAYFUL THEME
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap');
+@import "flowbite/src/themes/playful";
+*/
+
+/* *PLugins */
+@plugin "flowbite/plugin";
+
+/* *sources */
+@source "../node_modules/flowbite";
+
+/* *tailwindcss v4 */
 @import 'tailwindcss';
